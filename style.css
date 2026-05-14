@@ -1,101 +1,63 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body{
+body {
     font-family: Arial, sans-serif;
     background: #000;
     color: #fff;
+    line-height: 1.6;
 }
 
-a{
+a {
     text-decoration: none;
     color: inherit;
+    display: inline-block;
 }
 
-ul{
+ul {
     list-style: none;
 }
-.container{
-    width: 1107px;
-    height: 20px;
 
+.container {
+    max-width: 1107px;
+    width: 100%;
+    margin: 0 auto;
 }
-
-button{
-
-}
-input{
-    border: none;
-    outline: none;
-    background: none;
-}
-/* HEADER START */
-.header-container{
-     /* width: 1107px;
-    height: 20px; */
-    padding-left: 245px;
-    padding-right: 248px;
+/* HEADER */
+.header{
+    display: flex;
+     background-color: #151515;
 }
 .header-content{
     display: flex;
-    justify-content: space-between;
-    align-items: center;
 }
 .logo{
-    max-width: 100%;
-    margin-top: 6px;
-    margin-bottom: 6px;
+    margin: 8px 30px 8px 0;
 }
-.nav{
-    display: flex;
-    margin-left: 30px;
-    gap: 30px;
-}
-.nav-link{
+.header-nav-link{
     font-family: "Montserrat";
     font-weight: 700;
     font-size: 20px;
-    margin-top: 20px;
-    margin-bottom: 21px;
-
+    margin: 20px 30px 21px 0;
 }
 .header-icons{
-    display: flex;
-    margin-left: 683px;
+    margin: 22px 0 23px 670px;
+}
+.icons{
     gap: 25px;
 }
-.search-icon{}
-/* MAIN HERO SECTION START */
-.main-content{
-    background-image: url(./img/background.jpg);
-    background-size: 1500px;
-    width: 1600px;
-    height: 700px;
+/* MAIN SECTION HERO START */
+.hero{
+    display: flex;
+    background-image: url(./img/f03abe06658d8e92550bfaae988b5d0db84b8462\ \(1\).jpg
 }
-.main-title{
+.hero-tittle{
+    font-family: "Prosto One";
     font-weight: 400;
     font-size: 100px;
     line-height: 75px;
-    margin: 256px 504px 369px 432px;
-}
-.main-btn{
-    font-family: "Montserrat";
-    font-weight: 500;
-    font-size: 20px;
-    background-color: #FFFFFF;
-    color: black;
-    align-items: center;
-    padding: 13px 41px 13px 14px;
-    border-radius: 10px;
-    margin-top: -1000px;
-    margin-left: 664px;
-}
-.mini-icon{
-    width: 16px;
-    height: 15px;
-    /* margin: 386px 749px 299px 834px; */
-    color: white;
+    margin: 250px 537px 38px 432px;
 }
