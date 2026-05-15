@@ -20,6 +20,14 @@ a {
 ul {
     list-style: none;
 }
+.chiziq{
+    width: 7px;
+    height: 169px;
+    top: 1171px;
+    /* margin-top: 400px; */
+    margin-left: 1393px;
+    background-color: white;
+}
 
 .container {
     max-width: 1107px;
@@ -29,13 +37,15 @@ ul {
 /* HEADER */
 .header{
     display: flex;
-     background-color: #151515;
+    background-color: #151515;
 }
 .header-content{
     display: flex;
+    justify-content: space-between; 
+    align-items: center;
 }
 .logo{
-    margin: 8px 30px 8px 0;
+   margin: 8px 0;
 }
 .header-nav-link{
     font-family: "Montserrat";
@@ -44,20 +54,209 @@ ul {
     margin: 20px 30px 21px 0;
 }
 .header-icons{
-    margin: 22px 0 23px 670px;
+    display: flex;
+    gap: 30px;
+    margin: 0;
 }
 .icons{
     gap: 25px;
 }
 /* MAIN SECTION HERO START */
 .hero{
-    display: flex;
-    background-image: url(./img/f03abe06658d8e92550bfaae988b5d0db84b8462\ \(1\).jpg
+    width: 100%;
+    height: auto;
+    background-position: center;
+    background-size: cover;
+    height: 700px;
+    opacity: 1;
+    background-image: url(img/salom.jpg);
+    top: 59px;
+    left: -32.5px;
 }
-.hero-tittle{
+.hero-title{
     font-family: "Prosto One";
     font-weight: 400;
     font-size: 100px;
     line-height: 75px;
-    margin: 250px 537px 38px 432px;
+    padding: 250px 0 38px 300px;
+}
+.hero-btn{
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-size: 20px;
+    background-color: #FFFFFF;
+    color: black;
+    border-radius: 10px;
+    margin-left: 500px;
+    margin-bottom: 281px;
+    padding: 13px 41px 13px 14px;
+}
+.features{
+    display: flex;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.features-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.features-box3{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: -80px;
+}
+.features-text{
+    width: 538px;
+    height: 359px;
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-size: 22px;
+    margin-left: 168px;
+}
+.features-img{
+    width: 552px;
+    height: 335px;
+    margin: 59px 100px 0px 31px;
+}
+.features-img2{
+    width: 562px;
+    height: 450;
+    margin-top: -250px;
+    margin-left: 100px;
+}
+.features-text2{
+    width: 540px;
+    height: 107px;
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-size: 22px;
+    margin-right: 150px;
+    margin-top: -200px;
+}
+.features-text3{
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 20px;
+    width: 333px;
+    height: 120px;
+    margin-left: 180px;
+}
+.features-img3{
+    width: 268px;
+    height: 375px;
+    margin: 80px 86px 79px 0;
+}
+.features-text4{
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 20px;
+    width: 333px;
+    height: 144px;
+    margin-right: 247px
+
+}
+ /* SECTION PROMO START */
+.promo{
+    display: flex;
+}
+.promo-content{
+    display: flex;
+    margin: 79px 80px 55px 0px;
+    margin-left: 0px;
+}
+.promo-box{
+    width: 255px;
+    height: 312px;
+    border-radius: ;
+    background-color: #FFFFFF;
+    color: black;
+    border-radius: 6px;
+    margin-right: 30px;
+    margin-top: -80px;
+    
+}
+.promo-box-tittle{
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 20px;
+    margin-left: 58px;
+}
+.promo-box-img{
+    width: 127px;
+    height: 170px;
+    margin-left: 63px;
+}
+.promo-box-desc{
+    font-family: "Montserrat";
+    font-weight: 400;
+    font-size: 14px;
+    margin-left: 62px;
+}
+.promo-box-btn{
+    background-color: black;
+    color: white;
+    padding: 7px 57px 7px 57px;
+    margin: 20px 47px 15px 47px;
+}
+/* FOOTER START */
+.footer{
+    display: flex;
+    background-color: #151515;
+    color: white;
+}
+.footer-content{
+    display: flex;
+}
+.footer-logo{
+    margin: 81px 339px 81px 0; 
+}
+.footer-nav{
+    display: flex;
+    gap: 30px;
+    margin: 96px 0px 95px 0px;
+}
+.footer-nav-link{
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 20px;
+}
+.footer-payments{
+    display: flex;
+    gap: 24px;
+    margin: 80px 245px 80px 257px;
+}
+.promo-chiziq1{
+    width: 61px;
+    height: 1px;
+    margin-bottom: -40px;
+    margin-left: -20px;
+}
+.promo-chiziq2{
+    width: 61px;
+    height: 1px;
+    margin-left: -120px;
+    margin-bottom: -40px;
+}
+.hero-btn:hover{
+    transform: scale(1.05);   
+}
+.promo-box-btn:hover{
+    transform: scale(1.05);
+    /* background-color: gray; */
+}
+.footer-nav-link:hover{
+    /* color: gray; */
+    transform: scale(1.05);
+}
+.header-nav-link:hover{
+    /* color: gray; */
+    transform: scale(1.05);
+}
+.icons:hover{
+    transform: scale(1.05);
 }
